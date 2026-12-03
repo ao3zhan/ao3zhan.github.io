@@ -1,0 +1,14 @@
+User-agent: Baiduspider
+Allow: /
+Disallow: /go/
+Disallow: /complaint.html
+
+User-agent: bingbot
+Allow: /
+Disallow: /go/
+Disallow: /complaint.html
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://www.ao3own.cn/sitemap.xml
